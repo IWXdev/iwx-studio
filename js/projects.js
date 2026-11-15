@@ -37,7 +37,7 @@ const PROJECTS = [
     platforms: ["windows", "linux", "mac"],
     page: "games/in-the-air.html",
     thumbnail: "assets/in-the-air/in-the-air.png",
-    youtubeId: "IoHalbvmXh0",
+    youtubeId: "JABqvkJt5K0",
     screenshots: [
       "assets/in-the-air/itas.png",
       "assets/in-the-air/itas2.png",
