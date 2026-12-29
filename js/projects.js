@@ -29,8 +29,8 @@ const PROJECTS = [
     id: "proj-02",
     slug: "in-the-air",
     title: "In The Air",
-    tagline: "An emerging 3D game exploring floating islands in a magical universe",
-    engine: "Godot 4.7",
+    tagline: "Curiosity led you to an abandoned island. Now you need a way out",
+    engine: "Godot 4.8",
     lang: "GDScript + GDShader + C# + C++",
     status: "in-dev",
     year: "2026",
@@ -44,10 +44,10 @@ const PROJECTS = [
       "assets/in-the-air/itas3.png"
     ],
     description:
-      "Embark on an epic journey through floating islands in a magical universe. Explore unique environments, uncover secrets, and experience a fresh approach to 3D exploration gameplay.",
+      "The game A first-person shooter where you solve puzzles and face evil threats to stay alive. You play as [Name unknown], an explorer and hunter whose sea voyage leaves him facing the shores of a mysterious The island seems to have been a hub for organizations running unethical experiments. After they collapsed, it was left holding many surprises, waiting for you to discover them",
     tags: ["Exploration", "3D", "Fantasy"],
     links: {
-      play: null,
+      play: "https://iwx-10.itch.io/in-the-air",
       source: null
     }
   },
